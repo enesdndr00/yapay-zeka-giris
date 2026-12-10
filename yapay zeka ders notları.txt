@@ -1,0 +1,34 @@
+# Yapay Zeka (AI) Temel Ders Notları
+
+## 1. Yapay Zeka (Artificial Intelligence - AI) Nedir?
+İnsan zekasına özgü olan öğrenme, mantık yürütme, problem çözme, algılama ve karar verme gibi yeteneklerin bilgisayar sistemleri ve yazılımlar tarafından taklit edilmesidir.
+
+## 2. Yapay Zekanın Alt Dalları (Hiyerarşi)
+* **Yapay Zeka (AI):** En geniş kapsamdır. Makinelerin akıllı davranışlar sergilemesini hedefleyen tüm teknolojileri içerir.
+* **Makine Öğrenmesi (Machine Learning - ML):** Bilgisayarların açıkça programlanmadan, geçmiş verilerden örüntüler çıkararak kendi kendine öğrenmesini sağlayan alt daldır.
+* **Derin Öğrenme (Deep Learning - DL):** İnsan beynindeki nöronlardan esinlenen **Yapay Sinir Ağları** kullanarak büyük veri setlerinden karmaşık özellikleri öğrenen ML alt dalıdır.
+* **Üretken Yapay Zeka (Generative AI):** Mevcut verilerden öğrenerek sıfırdan metin, görsel, ses veya kod üretebilen modellerdir (Örn: Gemini, ChatGPT, Midjourney).
+
+## 3. Makine Öğrenmesi Türleri
+
+| Öğrenme Türü | Nasıl Çalışır? | Kullanım Örneği |
+| :--- | :--- | :--- |
+| **Gözetimli (Supervised)** | Etiketli verilerle (girdi + doğru cevap) eğitilir. | Spam e-posta tespiti, ev fiyat tahmini |
+| **Gözetimsiz (Unsupervised)** | Etiketsiz verilerdeki gizli grupları ve benzerlikleri bulur. | Müşteri segmentasyonu, anomali tespiti |
+| **Pekiştirmeli (Reinforcement)** | Deneme-yanılma ve ödül/ceza sistemiyle en iyi hamleyi öğrenir. | Satranç/Go oynayan botlar, otonom sürüş |
+
+## 4. Temel Kavramlar Sözlüğü
+* **Veri Seti (Dataset):** Modelin eğitilmesi ve test edilmesi için kullanılan ham bilgi topluluğu.
+* **Model:** Veri seti üzerinde eğitilerek karar verebilir hale getirilmiş matematiksel yapı.
+* **Eğitim (Training):** Modelin verilerdeki kalıpları öğrenme süreci.
+* **Çıkarım (Inference):** Eğitilmiş modelin yeni ve daha önce görmediği bir veriye karşı tahmin üretmesi.
+* **Büyük Dil Modelleri (LLM):** Milyarlarca kelimelik metinlerle eğitilmiş, insan dilini anlayan ve üreten yapay zeka modelleri.
+* **Prompt (İstem):** Yapay zeka modelinden istenen görevi tanımlayan metin komutu.
+* **API (Uygulama Programlama Arayüzü):** Yazılımların birbirleriyle haberleşmesini sağlayan köprü (Örn: Kendi kodumuzu bir AI modeline bağlamak için kullanılır).
+
+## 5. Bir Yapay Zeka Projesinin Yaşam Döngüsü
+1. **Problem Tanımlama:** Çözülecek sorunun netleştirilmesi.
+2. **Veri Toplama ve Temizleme:** Eksik veya hatalı verilerin ayıklanması.
+3. **Model Seçimi ve Eğitimi:** Probleme uygun algoritmanın eğitilmesi.
+4. **Test ve Değerlendirme:** Modelin doğruluk oranının ölçülmesi.
+5. **Canlıya Alma (Deployment):** Modelin kullanıcıların erişebileceği bir uygulamaya entegre edilmesi.
